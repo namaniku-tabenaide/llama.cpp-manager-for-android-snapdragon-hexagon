@@ -1,0 +1,24 @@
+# Generated launcher scripts (created by change.sh)
+run.sh
+server.sh
+
+# Installed llama.cpp builds
+llama/
+
+# Downloaded release tarballs
+llama-tar-gz/
+
+# Vendor libs copied from /vendor/lib64 by setup.sh
+lib64/
+
+# GGUF model files
+models/
+*.gguf
+
+# Editor / OS junk
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.idea/
+.vscode/
